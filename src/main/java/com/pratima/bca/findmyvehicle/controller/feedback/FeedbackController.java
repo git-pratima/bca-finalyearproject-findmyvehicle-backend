@@ -9,6 +9,7 @@ import com.pratima.bca.findmyvehicle.dto.feedback.FeedbackDashboardDto;
 import com.pratima.bca.findmyvehicle.dto.feedback.FeedbackDetailsDto;
 import com.pratima.bca.findmyvehicle.service.feedback.AppFeedbackService;
 import com.pratima.bca.findmyvehicle.service.feedback.FeedbackService;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Page;
@@ -23,7 +24,10 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
-
+@Tag(
+        name = "Feedback Management",
+        description = "Operations related to report feedback and application feedback submission"
+)
 @RestController
 @RequestMapping("/api")
 public class FeedbackController {

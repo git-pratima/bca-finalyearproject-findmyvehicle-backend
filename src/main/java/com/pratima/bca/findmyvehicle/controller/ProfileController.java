@@ -8,6 +8,7 @@ import com.pratima.bca.findmyvehicle.exception.ResourceNotFoundException;
 import com.pratima.bca.findmyvehicle.service.UserService;
 import com.pratima.bca.findmyvehicle.util.MailService;
 import com.pratima.bca.findmyvehicle.util.MapperService;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
@@ -16,7 +17,10 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.multipart.MultipartFile;
-
+@Tag(
+        name = "Profile Management",
+        description = "Operations related to user profile creation, retrieval, and updates"
+)
 @RestController
 @RequestMapping("/api/profile")
 public class ProfileController {

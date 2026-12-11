@@ -5,6 +5,7 @@ import com.pratima.bca.findmyvehicle.dto.Status;
 import com.pratima.bca.findmyvehicle.dto.notification.CreateNotificationRequest;
 import com.pratima.bca.findmyvehicle.dto.notification.NotificationDetailsDto;
 import com.pratima.bca.findmyvehicle.service.notification.NotificationService;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Page;
@@ -22,6 +23,10 @@ import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.multipart.MultipartFile;
 
+@Tag(
+        name = "Notification Management",
+        description = "Operations related to vehicle sightings, notifications, and notification status updates"
+)
 @RestController
 @RequestMapping("/api")
 public class NotificationController {

@@ -4,11 +4,16 @@ import com.pratima.bca.findmyvehicle.dto.Response;
 import com.pratima.bca.findmyvehicle.dto.Status;
 import com.pratima.bca.findmyvehicle.dto.home.DashboardData;
 import com.pratima.bca.findmyvehicle.service.home.HomeService;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
+@Tag(
+        name = "Home Page Services",
+        description = "Operations related to homepage content, statistics, and recent vehicle reports"
+)
 @RestController
 @RequestMapping({"/home", "/api/home"})
 public class HomeController {
